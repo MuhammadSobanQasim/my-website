@@ -116,6 +116,10 @@
       text-decoration: none;
     }
 
+    .is-hidden {
+      display: none !important;
+    }
+
     img {
       max-width: 100%;
       height: auto;
@@ -835,7 +839,8 @@
         <a href="#expertise" data-scroll>Expertise</a>
         <a href="#resilience" data-scroll>Resilience</a>
         <a href="#clients" data-scroll>Clients</a>
-        <a href="#inclusive" data-scroll>Inclusive</a>
+        <!-- HIDDEN: awaiting content. Remove "is-hidden" to restore -->
+        <a href="#inclusive" data-scroll class="is-hidden">Inclusive</a>
         <a href="#experts" data-scroll>Experts</a>
         <a href="#contact" data-scroll>Contact us</a>
       </nav>
@@ -1143,7 +1148,8 @@
   </section>
 
   <!-- ========== CASE STUDIES ========== -->
-  <section id="case-studies" aria-labelledby="cases-title">
+  <!-- HIDDEN: awaiting content. Remove "is-hidden" to restore -->
+  <section id="case-studies" class="is-hidden" aria-labelledby="cases-title">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Evidence</p>
@@ -1166,7 +1172,8 @@
   </section>
 
   <!-- ========== MEMBERSHIPS ========== -->
-  <section id="memberships" class="panel-deep" aria-labelledby="memberships-title">
+  <!-- HIDDEN: awaiting content. Remove "is-hidden" to restore -->
+  <section id="memberships" class="panel-deep is-hidden" aria-labelledby="memberships-title">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">Networks</p>
@@ -1242,7 +1249,8 @@
   </section>
 
   <!-- ========== INCLUSIVE / PSYCHOSOCIAL SUPPORT ========== -->
-  <section id="inclusive" class="panel" aria-labelledby="inclusive-title">
+  <!-- HIDDEN: awaiting content. Remove "is-hidden" to restore -->
+  <section id="inclusive" class="panel is-hidden" aria-labelledby="inclusive-title">
     <div class="wrap">
       <div class="section-head">
         <p class="eyebrow">People-centred resilience</p>
@@ -1404,18 +1412,19 @@
             <!-- Expert 7: Muhammad Soban Qasim -->
             <article class="expert">
               <h3>Muhammad Soban Qasim</h3>
-              <p class="expert-role">Data Analyst &amp; Project Reporting Specialist</p>
+              <p class="expert-role">AI and Analytics Engineer</p>
               <p class="expert-summary">
-                Business, financial, and data analyst with six years’ experience delivering analytics,
-                dashboards, and full-lifecycle system solutions. He currently leads project delivery
-                and performance reporting for firm initiatives, turning operational and financial data
-                into decisions for partners and clients.
+                Business, financial, and data professional with six years’ experience building analytics, machine learning, and automation solutions across the full system lifecycle. He currently leads project delivery and performance reporting for firm initiatives, engineering data pipelines, predictive models, AI agents, and dashboards that turn operational and financial data into decisions for partners and clients.
               </p>
               <ul class="expert-tags">
                 <li>Data analysis</li>
-                <li>Project management</li>
+                <li>Data science</li>
+                <li>Machine learning</li>
+                <li>AI agents</li>
+                <li>Automation</li>
                 <li>KPI reporting</li>
                 <li>Power BI / Tableau</li>
+                <li>Project management</li>
                 <li>Process improvement</li>
               </ul>
             </article>
@@ -1453,6 +1462,34 @@
                 <li>Construction forensics &amp; dispute quantum</li>
               </ul>
             </article>
+
+            <!-- Expert 10: Lt Col Muhammad Qasim (retd) -->
+            <article class="expert">
+              <h3>Lt Col Muhammad Qasim (retd)</h3>
+              <p class="expert-role">Senior Project Manager (Civil Engr)</p>
+              <p class="expert-summary">
+                Professional engineer and project manager with over 25 years’ experience in project planning, implementation, execution, management, and reporting. Has led civil works across roads, water supply and sewerage, high-rise residential, and large infrastructure programmes with NLC, military engineering services, and related organisations.
+              </p>
+              <ul class="expert-tags">
+                <li>Project management</li>
+                <li>Civil engineering</li>
+                <li>Infrastructure development</li>
+              </ul>
+            </article>
+
+            <!-- Expert 11: Alishba Khan -->
+            <article class="expert">
+              <h3>Alishba Khan</h3>
+              <p class="expert-role">International Sustainable Finance and Parametric Insurance Expert/Manager</p>
+              <p class="expert-summary">
+                Finance and development professional with approximately 13 years’ experience in sustainable finance, carbon finance, climate and disaster risk financing, and parametric insurance. She has led UNDP Flood Recovery program operations and previously headed economic and financial analysis at NDRMF on multi-sector climate and disaster programmes.
+              </p>
+              <ul class="expert-tags">
+                <li>Sustainable finance</li>
+                <li>Climate &amp; disaster risk financing</li>
+                <li>Parametric insurance</li>
+              </ul>
+            </article>
           </div>
         </div>
         <div class="experts-carousel-nav">
@@ -1475,7 +1512,7 @@
         <div class="contact-block">
           <h3>Pakistan offices</h3>
           <ul>
-            <li>3003A, World Trade Center, Giga Mall, RWP</li>
+            <li>3003A, World Trade Center, Giga Mall, Islamabad</li>
             <li>79 Executive, Chaklala Scheme III, RWP</li>
           </ul>
         </div>
