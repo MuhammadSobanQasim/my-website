@@ -1143,6 +1143,15 @@
             <p>Dirty rivers and degraded landscapes that show climate pressure.</p>
           </div>
         </article>
+        <article class="media-slot">
+          <div class="media-frame">
+            <img src="Pictures/El%20Nino.png" alt="El Nino" width="640" height="400" loading="lazy" />
+          </div>
+          <div class="media-copy">
+            <h3>El Nino</h3>
+            <p>Shifts in rainfall and temperature patterns that will intensify climate stress in 2027.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -1488,6 +1497,34 @@
                 <li>Sustainable finance</li>
                 <li>Climate &amp; disaster risk financing</li>
                 <li>Parametric insurance</li>
+              </ul>
+            </article>
+
+            <!-- Expert 12: Muhammad Anwar Hussain Chaudhry -->
+            <article class="expert">
+              <h3>Muhammad Anwar Hussain Chaudhry</h3>
+              <p class="expert-role">Senior Chief (Technical)</p>
+              <p class="expert-summary">
+                Senior Chief (Technical) at the Ministry of Planning, Development &amp; Special Initiatives with over two decades in public sector development planning. He leads formulation and oversight of PSDP physical infrastructure portfolios and has contributed to Vision 2025, the 4RF, and related national planning frameworks.
+              </p>
+              <ul class="expert-tags">
+                <li>Development planning</li>
+                <li>Physical infrastructure</li>
+                <li>Urban planning</li>
+              </ul>
+            </article>
+
+            <!-- Expert 13: Ahmed Kamal -->
+            <article class="expert">
+              <h3>Ahmed Kamal</h3>
+              <p class="expert-role">Chief Engineering Advisor &amp; Chairman, Federal Flood Commission (Former)</p>
+              <p class="expert-summary">
+                Water sector specialist with over 36 years’ experience in water resource management, disaster risk reduction, and flood forecasting and warning systems. Formerly Chief Engineering Advisor to the Government and Chairman of the Federal Flood Commission, with senior NDMA roles and advisory work for UNDP and UNICEF.
+              </p>
+              <ul class="expert-tags">
+                <li>Water resource management</li>
+                <li>Disaster risk reduction</li>
+                <li>Flood management</li>
               </ul>
             </article>
           </div>
