@@ -350,13 +350,25 @@
     }
 
     .section-head {
-      max-width: 62ch;
-      margin-bottom: 2rem;
+      width: 100%;
+      max-width: none;
+      margin: 0 0 2rem;
+      text-align: left;
+    }
+
+    .section-head .eyebrow {
+      margin-top: 0;
     }
 
     .section-head p {
       margin-top: 0.85rem;
+      max-width: none;
       color: var(--color-muted);
+    }
+
+    .section-head > p:not(.eyebrow) {
+      width: 100%;
+      max-width: none;
     }
 
     .panel {
@@ -944,6 +956,12 @@
           </p>
         </article>
         <article class="focus-item">
+          <h3>Legal consultation</h3>
+          <p>
+            Review of existing laws and policies to identify gaps and develop practical, implementable recommendations.
+          </p>
+        </article>
+        <article class="focus-item">
           <h3>Cross-sector collaboration</h3>
           <p>
             Coordination across ministries, provinces, donors, and implementing partners for
@@ -1148,8 +1166,8 @@
             <img src="Pictures/El%20Nino.png" alt="El Nino" width="640" height="400" loading="lazy" />
           </div>
           <div class="media-copy">
-            <h3>El Nino</h3>
-            <p>Shifts in rainfall and temperature patterns that will intensify climate stress in 2027.</p>
+            <h3>El Nino 2027</h3>
+            <p>El Nino will intensify climate stress in 2027.</p>
           </div>
         </article>
       </div>
